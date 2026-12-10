@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FindIt Campus | Login</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <!-- Left Section -->
+        <div class="welcome-section">
+
+            <div class="logo">
+                <span class="logo-icon">F</span>
+                <span>FindIt Campus</span>
+            </div>
+
+            <div class="welcome-content">
+                <h1>Lost something?</h1>
+
+                <p>
+                    Find what matters.
+                    Reconnect with your belongings through
+                    our campus lost and found platform.
+                </p>
+            </div>
+
+            <div class="welcome-footer">
+                Campus Lost & Found System
+            </div>
+
+        </div>
+
+
+        <!-- Right Section -->
+        <div class="form-section">
+
+            <div class="form-content">
+
+                <h2>Welcome Back</h2>
+
+                <p class="subtitle">
+                    Sign in to your student account.
+                </p>
+
+                <form id="loginForm">
+
+                    <div class="input-group">
+
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="password">Password</label>
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            required
+                        >
+
+                    </div>
+
+
+                    <button type="submit" class="login-button">
+                        Sign In
+                    </button>
+
+                </form>
+
+
+                <p id="message"></p>
+
+
+                <div class="register-link">
+
+                    Don't have an account?
+
+                    <a href="register.html">Create an account</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Connect JavaScript file -->
+    <script src="api.js"></script>
+    <script src="login.js"></script>
+
+</body>
+</html>

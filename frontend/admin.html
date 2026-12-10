@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FindIt Campus | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <span class="logo-icon">F</span>
+            FindIt Campus Admin
+        </div>
+
+        <div class="nav-links">
+            <a href="admin.html" class="active">Dashboard</a>
+            <a href="login.html">Logout</a>
+        </div>
+
+    </nav>
+
+
+    <main class="page-container">
+
+        <div class="page-heading">
+
+            <h1>Admin Dashboard</h1>
+
+            <p>
+                Manage student accounts, lost and found reports,
+                and possible item matches.
+            </p>
+
+        </div>
+
+
+        <!-- Statistics -->
+        <h2 class="section-title">System Overview</h2>
+
+        <div class="stats-container">
+
+            <div class="stat-card">
+                <h3 id="studentCount">0</h3>
+                <p>Registered Students</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="lostCount">0</h3>
+                <p>Lost Reports</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="foundCount">0</h3>
+                <p>Found Reports</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="pendingCount">0</h3>
+                <p>Pending Reports</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="reviewCount">0</h3>
+                <p>Matches to Review</p>
+            </div>
+
+        </div>
+
+
+        <!-- Report Management -->
+        <h2 class="section-title">Manage Reports</h2>
+
+        <div class="filter-container">
+
+            <label for="statusFilter">Filter by Status:</label>
+
+            <select id="statusFilter">
+
+                <option value="All">All Reports</option>
+
+                <option value="Pending">Pending</option>
+
+                <option value="Matched">Matched</option>
+
+                <option value="Resolved">Resolved</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Report ID</th>
+                        <th>Student</th>
+                        <th>Item</th>
+                        <th>Type</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="adminReportTable">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+        <p id="emptyMessage"></p>
+
+
+        <!-- AI Match Management -->
+        <div class="match-section">
+
+            <h2 class="section-title">AI Match Review</h2>
+
+            <p>
+                Review possible matches suggested by the matching system.
+            </p>
+
+            <a href="matches.html" class="match-button">
+                Review Suggested Matches
+            </a>
+
+        </div>
+
+    </main>
+
+
+    <script src="api.js"></script>
+    <script src="admin.js"></script>
+
+</body>
+</html>

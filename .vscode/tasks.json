@@ -1,0 +1,14 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            // Terminal > Run Task > Run FindIt Campus (alternative to F5)
+            "label": "Run FindIt Campus",
+            "type": "shell",
+            "command": "./run.sh",
+            "windows": { "command": ".\\run.bat" },
+            "problemMatcher": [],
+            "presentation": { "reveal": "always", "panel": "dedicated" }
+        }
+    ]
+}

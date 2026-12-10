@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FindIt Campus | All Reports</title>
+
+    <link rel="stylesheet" href="all-reports.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <span class="logo-icon">F</span>
+            FindIt Campus
+        </div>
+
+        <div class="nav-links">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="report-lost.html">Report Lost</a>
+            <a href="report-found.html">Report Found</a>
+            <a href="all-reports.html" class="active">All Reports</a>
+            <a href="matches.html">AI Matches</a>
+            <a href="my-reports.html">My Reports</a>
+            <a href="login.html">Logout</a>
+        </div>
+
+    </nav>
+
+
+    <main class="page-container">
+
+        <div class="page-heading">
+
+            <h1>All Reports</h1>
+
+            <p>
+                Browse every lost and found report on campus. Contact details are never shown here; an admin helps connect owners once a match is approved.
+            </p>
+
+        </div>
+
+
+        <!-- Filter -->
+        <div class="filter-container">
+
+            <label for="searchBox">Search:</label>
+
+            <input type="search" id="searchBox" placeholder="Item, place or category">
+
+
+            <label for="reportFilter">Filter Reports:</label>
+
+            <select id="reportFilter">
+
+                <option value="All">All Reports</option>
+
+                <option value="Lost">Lost Items</option>
+
+                <option value="Found">Found Items</option>
+
+            </select>
+
+        </div>
+
+
+        <!-- Reports -->
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Report ID</th>
+                        <th>Item Name</th>
+                        <th>Type</th>
+                        <th>Category</th>
+                        <th>Location</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                        <th>Image</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="reportTable">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+        <p id="emptyMessage"></p>
+
+    </main>
+
+
+    <script src="api.js"></script>
+    <script src="all-reports.js"></script>
+
+</body>
+</html>

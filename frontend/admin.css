@@ -1,0 +1,264 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f3f6;
+    color: #333;
+}
+
+/* Navigation */
+.navbar {
+    background-color: #172554;
+    color: white;
+    padding: 20px 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.logo-icon {
+    background-color: white;
+    color: #172554;
+
+    width: 35px;
+    height: 35px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 8px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #93c5fd;
+}
+
+/* Main content */
+.page-container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 45px auto;
+}
+
+.page-heading {
+    margin-bottom: 35px;
+}
+
+.page-heading h1 {
+    color: #172554;
+    margin-bottom: 10px;
+}
+
+.page-heading p {
+    color: #777;
+    line-height: 1.6;
+}
+
+.section-title {
+    color: #172554;
+    margin-bottom: 20px;
+}
+
+/* Statistics */
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 18px;
+    margin-bottom: 40px;
+}
+
+.stat-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.stat-card h3 {
+    color: #1e40af;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.stat-card p {
+    color: #777;
+    font-size: 13px;
+}
+
+/* Filter */
+.filter-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.filter-container label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.filter-container select {
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+}
+
+/* Report table */
+.table-container {
+    background-color: white;
+    border-radius: 12px;
+    overflow-x: auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+table {
+    width: 100%;
+    min-width: 800px;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #172554;
+    color: white;
+    padding: 17px;
+    text-align: left;
+    font-size: 13px;
+}
+
+td {
+    padding: 17px;
+    border-bottom: 1px solid #eee;
+    font-size: 13px;
+}
+
+/* Status */
+.status {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.pending {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.matched {
+    background-color: #dbeafe;
+    color: #1e40af;
+}
+
+.resolved {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+/* Action buttons */
+.action-select {
+    padding: 8px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+}
+
+/* Match section */
+.match-section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 40px;
+}
+
+.match-section p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.match-button {
+    display: inline-block;
+    padding: 12px 18px;
+    background-color: #1e40af;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.match-button:hover {
+    background-color: #1e3a8a;
+}
+
+#emptyMessage {
+    text-align: center;
+    color: #777;
+    margin-top: 20px;
+}
+
+/* Mobile */
+@media (max-width: 800px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .stats-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* Added for the connected version */
+.delete-button {
+    background-color: #fee2e2;
+    color: #991b1b;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 6px;
+}
+
+.delete-button:hover {
+    background-color: #fecaca;
+}

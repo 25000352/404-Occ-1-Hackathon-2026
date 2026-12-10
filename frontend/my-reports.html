@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FindIt Campus | My Reports</title>
+
+    <link rel="stylesheet" href="my-reports.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <span class="logo-icon">F</span>
+            FindIt Campus
+        </div>
+
+        <div class="nav-links">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="report-lost.html">Report Lost</a>
+            <a href="report-found.html">Report Found</a>
+            <a href="all-reports.html">All Reports</a>
+            <a href="matches.html">AI Matches</a>
+            <a href="my-reports.html" class="active">My Reports</a>
+            <a href="login.html">Logout</a>
+        </div>
+
+    </nav>
+
+
+    <main class="page-container">
+
+        <div class="page-heading">
+
+            <h1>My Reports</h1>
+
+            <p>
+                View and track the items you have reported.
+            </p>
+
+        </div>
+
+
+        <!-- Filter -->
+        <div class="filter-container">
+
+            <label for="reportFilter">Filter Reports:</label>
+
+            <select id="reportFilter">
+
+                <option value="All">All Reports</option>
+
+                <option value="Lost">Lost Items</option>
+
+                <option value="Found">Found Items</option>
+
+            </select>
+
+        </div>
+
+
+        <!-- Reports -->
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Report ID</th>
+                        <th>Item Name</th>
+                        <th>Type</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                        <th>Image</th>
+                        <th>Action</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="reportTable">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+        <p id="emptyMessage"></p>
+
+    </main>
+
+
+    <script src="api.js"></script>
+    <script src="my-reports.js"></script>
+
+</body>
+</html>

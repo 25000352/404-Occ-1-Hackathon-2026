@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FindIt Campus | Dashboard</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <span class="logo-icon">F</span>
+            FindIt Campus
+        </div>
+
+        <div class="nav-links">
+            <a href="dashboard.html" class="active">Dashboard</a>
+            <a href="report-lost.html">Report Lost</a>
+            <a href="report-found.html">Report Found</a>
+            <a href="all-reports.html">All Reports</a>
+            <a href="matches.html">AI Matches</a>
+            <a href="my-reports.html">My Reports</a>
+            <a href="login.html">Logout</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Main Content -->
+    <main class="dashboard-container">
+
+        <div class="welcome">
+            <h1>Welcome to FindIt Campus!</h1>
+
+            <p>
+                Manage your lost and found reports
+                all in one place.
+            </p>
+        </div>
+
+
+        <!-- Report Buttons -->
+        <div class="action-container">
+
+            <div class="action-card">
+
+                <h3>Lost Something?</h3>
+
+                <p>
+                    Report an item that you have lost
+                    around campus.
+                </p>
+
+                <a href="report-lost.html" class="action-button">
+                    Report Lost Item
+                </a>
+
+            </div>
+
+
+            <div class="action-card">
+
+                <h3>Found Something?</h3>
+
+                <p>
+                    Help someone recover their
+                    missing belongings.
+                </p>
+
+                <a href="report-found.html" class="action-button">
+                    Report Found Item
+                </a>
+
+            </div>
+
+            <div class="action-card">
+
+                <h3>Looking for Something?</h3>
+
+                <p>
+                    Browse every lost and found report
+                    on campus.
+                </p>
+
+                <a href="all-reports.html" class="action-button">
+                    Browse All Reports
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Summary Cards -->
+        <h2 class="section-title">Your Activity</h2>
+
+        <div class="stats-container">
+
+            <div class="stat-card">
+                <h3 id="lostCount">0</h3>
+                <p>Lost Reports</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="foundCount">0</h3>
+                <p>Found Reports</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="matchCount">0</h3>
+                <p>Possible Matches</p>
+            </div>
+
+        </div>
+
+
+        <!-- Recent Activity -->
+        <h2 class="section-title">Recent Activity</h2>
+
+        <div class="activity-container" id="activityList">
+
+            <p class="empty-message">
+                No reports have been submitted yet.
+            </p>
+
+        </div>
+
+    </main>
+
+
+    <script src="api.js"></script>
+    <script src="dashboard.js"></script>
+
+</body>
+</html>

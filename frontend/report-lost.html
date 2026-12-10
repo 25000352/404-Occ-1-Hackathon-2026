@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FindIt Campus | Report Lost Item</title>
+
+    <link rel="stylesheet" href="report-lost.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <span class="logo-icon">F</span>
+            FindIt Campus
+        </div>
+
+        <div class="nav-links">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="report-lost.html" class="active">Report Lost</a>
+            <a href="report-found.html">Report Found</a>
+            <a href="all-reports.html">All Reports</a>
+            <a href="matches.html">AI Matches</a>
+            <a href="my-reports.html">My Reports</a>
+            <a href="login.html">Logout</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Main Form -->
+    <main class="page-container">
+
+        <div class="page-heading">
+
+            <h1>Report a Lost Item</h1>
+
+            <p>
+                Provide the details of your missing item
+                to help us find a possible match.
+            </p>
+
+        </div>
+
+
+        <div class="form-container">
+
+            <form id="lostForm">
+
+                <!-- Item Name -->
+                <div class="input-group">
+
+                    <label for="itemName">Item Name</label>
+
+                    <input
+                        type="text"
+                        id="itemName"
+                        placeholder="Example: Black wallet"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Category -->
+                <div class="input-group">
+
+                    <label for="category">Item Category</label>
+
+                    <select id="category" required>
+
+                        <option value="">Select a category</option>
+
+                        <option value="Electronics">Electronics</option>
+
+                        <option value="Personal Belongings">Personal Belongings</option>
+
+                        <option value="Documents">Documents</option>
+
+                        <option value="Clothing">Clothing</option>
+
+                        <option value="Accessories">Accessories</option>
+
+                        <option value="Others">Others</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Location -->
+                <div class="input-group">
+
+                    <label for="location">Location Lost</label>
+
+                    <input
+                        type="text"
+                        id="location"
+                        placeholder="Example: Library, Level 2"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Date -->
+                <div class="input-group">
+
+                    <label for="dateLost">Date Lost</label>
+
+                    <input
+                        type="date"
+                        id="dateLost"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Description -->
+                <div class="input-group">
+
+                    <label for="description">Item Description</label>
+
+                    <textarea
+                        id="description"
+                        rows="5"
+                        placeholder="Describe your item, including its colour, brand and other identifying features."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <!-- Image -->
+                <div class="input-group">
+
+                    <label for="itemImage">Upload Item Image (Optional)</label>
+
+                    <input
+                        type="file"
+                        id="itemImage"
+                        accept="image/*"
+                    >
+
+                </div>
+
+
+                <button type="submit" class="submit-button">
+                    Submit Lost Report
+                </button>
+
+                <p id="message"></p>
+
+            </form>
+
+        </div>
+
+    </main>
+
+
+    <script src="api.js"></script>
+    <script src="report-lost.js"></script>
+
+</body>
+</html>

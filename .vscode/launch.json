@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            // Press F5 (or Run > Start Debugging) to start FindIt Campus.
+            // Then open http://localhost:8080 in your browser.
+            "type": "java",
+            "name": "Run FindIt Campus",
+            "request": "launch",
+            "mainClass": "Server",
+            "cwd": "${workspaceFolder}"
+            // To use live AI matching, remove the comment markers on the next lines
+            // and paste your key. Never submit this file with a real key in it.
+            // ,"env": { "ILMU_API_KEY": "your-key-here" }
+        }
+    ]
+}

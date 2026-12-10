@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FindIt Campus | Suggested Matches</title>
+
+    <link rel="stylesheet" href="matches.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <span class="logo-icon">F</span>
+            FindIt Campus
+        </div>
+
+        <div class="nav-links">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="report-lost.html">Report Lost</a>
+            <a href="report-found.html">Report Found</a>
+            <a href="all-reports.html">All Reports</a>
+            <a href="matches.html" class="active">AI Matches</a>
+            <a href="my-reports.html">My Reports</a>
+            <a href="login.html">Logout</a>
+        </div>
+
+    </nav>
+
+
+    <main class="page-container">
+
+        <div class="page-heading">
+
+            <h1>AI Suggested Matches</h1>
+
+            <p>
+                View possible matches between lost and found items
+                based on their descriptions and reported locations.
+            </p>
+
+        </div>
+
+
+        <div class="info-box">
+
+            <h3>How does matching work?</h3>
+
+            <p>
+                Our matching system compares item categories,
+                descriptions and locations to identify
+                potentially similar reports. A match is only a suggestion;
+                an admin verifies ownership before an item is returned.
+            </p>
+            <p id="aiMode"></p>
+
+        </div>
+
+
+        <div class="toolbar">
+            <h2 class="section-title">Possible Matches</h2>
+            <button type="button" id="checkButton" class="check-button">Check for new matches</button>
+        </div>
+        <p id="matchMessage" class="match-message"></p>
+
+        <div id="matchList" class="match-list">
+
+        </div>
+
+    </main>
+
+
+    <script src="api.js"></script>
+    <script src="matches.js"></script>
+
+</body>
+</html>
